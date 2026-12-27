@@ -23,7 +23,6 @@
    - **Disk configuration**
      - **Partitioning**: best-effort default layout, `btrfs`, default subvolumes, compression.
        **Wipes the selected disk**
-     - **Btrfs snapshots**: leave unset, `dotfiles` sets up Snapper
    - **Hostname**: `archlinux` if not set
    - **Authentication**: one user, as superuser
 
